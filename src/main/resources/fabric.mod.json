@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "modulepositioning",
+  "version": "${version}",
+  "name": "ModulePositioning",
+  "description": "检查模组信息",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/modulepositioning/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "top.mcocet.modulepositioning.client.ModulepositioningDataGenerator"
+    ],
+    "client": [
+      "top.mcocet.modulepositioning.client.ModulepositioningClient"
+    ]
+  },
+  "mixins": [
+    "modulepositioning.mixins.json",
+    {
+      "config": "modulepositioning.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
